@@ -1,6 +1,7 @@
 #   ELITEmart
 A Flutter-based e-commerce app with Firebase backend.
 
+Maintained by Cheshta Taneja
 Features
 User authentication
 Product browsing
